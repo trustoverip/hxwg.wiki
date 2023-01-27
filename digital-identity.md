@@ -7,5 +7,5 @@ Distinguish from other types of identity e.g. political identity, cultural ident
 Apple ID, Google ID, Facebook Connect, a digital vaccine passport or an account with a digital service provider used to login (authenticate) to that service are all examples of digital identities for individuals.  GLEIF’s vLEI is an example of digital identity for organisations, and an Electronic Mobile Equipment Identifier is an example of digital identity for things.
 # Related concepts
 * [digital identity ecosystem](https://trustoverip.github.io/hxwg/glossary.html#digital-identity-ecosystem)
-# Tags  
+# Tags
  #sovrin #harmstf #essif
