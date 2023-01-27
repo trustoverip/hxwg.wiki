@@ -3,7 +3,7 @@ Edge agency is the ability of all [parties](https://essif-lab.github.io/framewor
 # Purpose
 One of four harms mitigation strategies implemented at the intersection of the [P2P decision context](https://trustoverip.github.io/hxwg/glossary.html#P2P-decision-context) and the [internal life context](https://trustoverip.github.io/hxwg/glossary.html#internal-life-context) focused on protecting from [direct harm](https://trustoverip.github.io/hxwg/glossary.html#direct-harm).
 # Criterion
-Applies to [parties](https://essif-lab.github.io/framework/docs/essifLab-glossary#party) not [actors](https://essif-lab.github.io/framework/docs/essifLab-glossary#actor)
+Applies to [parties](https://essif-lab.github.io/framework/docs/essifLab-glossary#party) not [actors](https://essif-lab.github.io/framework/docs/essifLab-glossary#actor).
 # Examples
 Allowing users to purchase goods in an online store with a guest account instead of obliging them to create a customer account.  An informed consent process. A cooling off period.
 # Related concepts
