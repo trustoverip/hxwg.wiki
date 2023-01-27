@@ -10,5 +10,5 @@ Allowing users to purchase goods in an online store with a guest account instead
 * [collective resiliency](https://trustoverip.github.io/hxwg/glossary.html#collective-resiliency)
 * [vulnerability recognition](https://trustoverip.github.io/hxwg/glossary.html#vulnerability-recognition)
 * [balance of power](https://trustoverip.github.io/hxwg/glossary.html#balance-of-power)
-# Tags  
+# Tags
  #harmstf
